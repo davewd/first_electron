@@ -9,6 +9,6 @@
   "author": "Dave Dawson",
   "license": "ISC",
   "devDependencies": {
-    "electron": "^4.1.4"
+    "electron": "^39.2.7"
   }
 }
